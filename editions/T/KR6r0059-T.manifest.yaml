@@ -1,0 +1,570 @@
+canonical_identifier: bkk:krp/KR6r0059/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0059/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大唐西域求法高僧傳
+  identifiers:
+    krp: KR6r0059
+    cbeta: T51n2066
+    cbeta_old_id: T51n2066
+    authorityid: CA0000686
+    json_key: T2066
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2066.xml
+    old_id: T51n2066
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0059_000-T.yaml, hash: 'sha256:6881d3edac25c817a887b72e3bbf172d4480ccdb3fc1747b6bd57ba26c44ff70'}
+  - {seq: 1, filename: KR6r0059_001-T.yaml, hash: 'sha256:af800a361d4fb7498609df45b1eeddeab79ddf1be15647d61d12ac68991fb141'}
+  - {seq: 2, filename: KR6r0059_002-T.yaml, hash: 'sha256:850d1de31ac63781068a52b6703d653ebced47cc0e9227e7d370903c7b257c43'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0059_000-T.markers.yaml, hash: 'sha256:7518c5f2f5562a08510e3bd40dc9b8076e9bf794561c2786025657226d98a04d'}
+  - {seq: 1, role: markers, filename: assets/KR6r0059_001-T.markers.yaml, hash: 'sha256:979c8bed52f5d45dce288302db6c958a1081c6b0c91114872f1bcf4ebb7c354d'}
+  - {seq: 2, role: markers, filename: assets/KR6r0059_002-T.markers.yaml, hash: 'sha256:cf9f7940da896783c963027911c0c9ffb56ba7cfac57046165473a96e1ddfb2a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7630
+  label: 大唐西域求法高僧傳卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-2
+    span:
+    - body
+    - 294
+    - 294
+  label: 總五十六人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-3
+    span:
+    - body
+    - 674
+    - 674
+  label: 太州玄照法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-4
+    span:
+    - body
+    - 1571
+    - 1571
+  label: 齊州道希法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-5
+    span:
+    - body
+    - 1832
+    - 1832
+  label: 齊州師鞭法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-6
+    span:
+    - body
+    - 1898
+    - 1898
+  label: 新羅阿離耶跋摩法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-7
+    span:
+    - body
+    - 2042
+    - 2042
+  label: 新羅慧業法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-8
+    span:
+    - body
+    - 2125
+    - 2125
+  label: 新羅玄太法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-9
+    span:
+    - body
+    - 2203
+    - 2203
+  label: 新羅玄恪法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-10
+    span:
+    - body
+    - 2242
+    - 2242
+  label: 新羅復有法師二人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-11
+    span:
+    - body
+    - 2278
+    - 2278
+  label: 覩貨羅佛陀跋摩師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-12
+    span:
+    - body
+    - 2358
+    - 2358
+  label: 并州道方法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-13
+    span:
+    - body
+    - 2408
+    - 2408
+  label: 并州道生法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-14
+    span:
+    - body
+    - 2519
+    - 2519
+  label: 并州常愍禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-15
+    span:
+    - body
+    - 2941
+    - 2941
+  label: 京師末底僧訶師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-16
+    span:
+    - body
+    - 3002
+    - 3002
+  label: 京師玄會法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-17
+    span:
+    - body
+    - 3206
+    - 3206
+  label: 質多跋摩師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-18
+    span:
+    - body
+    - 3343
+    - 3343
+  label: 吐蕃公主嬭母息二人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-19
+    span:
+    - body
+    - 3388
+    - 3388
+  label: 隆法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-20
+    span:
+    - body
+    - 3445
+    - 3445
+  label: 益州明遠法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-21
+    span:
+    - body
+    - 3729
+    - 3729
+  label: 益州義朗律師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-22
+    span:
+    - body
+    - 3917
+    - 3917
+  label: 益州會寧律師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-23
+    span:
+    - body
+    - 4249
+    - 4249
+  label: 交州運期法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-24
+    span:
+    - body
+    - 4320
+    - 4320
+  label: 交州木叉提婆師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-25
+    span:
+    - body
+    - 4366
+    - 4366
+  label: 交州窺沖法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-26
+    span:
+    - body
+    - 4452
+    - 4452
+  label: 交州慧琰法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-27
+    span:
+    - body
+    - 4481
+    - 4481
+  label: 信胄法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-28
+    span:
+    - body
+    - 4569
+    - 4569
+  label: 愛州智行法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-29
+    span:
+    - body
+    - 4614
+    - 4614
+  label: 愛州大乘燈禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-30
+    span:
+    - body
+    - 5037
+    - 5037
+  label: 唐國僧伽跋摩師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-31
+    span:
+    - body
+    - 5207
+    - 5207
+  label: 高昌彼岸智岸二人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-32
+    span:
+    - body
+    - 5275
+    - 5275
+  label: 洛陽曇潤法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-33
+    span:
+    - body
+    - 5348
+    - 5348
+  label: 洛陽義輝論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-34
+    span:
+    - body
+    - 5435
+    - 5435
+  label: 又大唐三人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0059_T_001-mulu-35
+    span:
+    - body
+    - 5476
+    - 5476
+  label: 新羅慧輪法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8257
+  label: 大唐西域求法高僧傳卷下并重歸南海傳
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 荊州道琳法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-2
+    span:
+    - body
+    - 731
+    - 731
+  label: 荊州曇光法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-3
+    span:
+    - body
+    - 813
+    - 813
+  label: 又大唐一人
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-4
+    span:
+    - body
+    - 857
+    - 857
+  label: 荊州慧命禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-5
+    span:
+    - body
+    - 921
+    - 921
+  label: 潤州玄逵律師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-6
+    span:
+    - body
+    - 2529
+    - 2529
+  label: 晉州善行法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-7
+    span:
+    - body
+    - 2589
+    - 2589
+  label: 襄陽靈運法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-8
+    span:
+    - body
+    - 2681
+    - 2681
+  label: 澧州僧哲禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-9
+    span:
+    - body
+    - 3043
+    - 3043
+  label: 洛陽智弘律師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-10
+    span:
+    - body
+    - 3552
+    - 3552
+  label: 荊州無行禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-11
+    span:
+    - body
+    - 4949
+    - 4949
+  label: 荊州法振禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-12
+    span:
+    - body
+    - 5142
+    - 5142
+  label: 澧州大津法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-13
+    span:
+    - body
+    - 5408
+    - 5408
+  label: 又重歸南海傳有師資四人
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-14
+    span:
+    - body
+    - 5419
+    - 5419
+  label: 苾芻貞固律師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-15
+    span:
+    - body
+    - 7318
+    - 7318
+  label: 孟懷業
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-16
+    span:
+    - body
+    - 7448
+    - 7448
+  label: 苾芻道宏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0059_T_002-mulu-17
+    span:
+    - body
+    - 7857
+    - 7857
+  label: 苾芻法朗
+  type: mulu
+  level: 1
+hash: sha256:15b1b0965f82d603f307c6bafe97668cdb71c7f50203b87e130c19e953877780

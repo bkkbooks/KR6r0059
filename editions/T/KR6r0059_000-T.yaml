@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0059/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大唐西域求法高僧傳
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2066.xml
+    old_id: T51n2066
+hash: sha256:6881d3edac25c817a887b72e3bbf172d4480ccdb3fc1747b6bd57ba26c44ff70
